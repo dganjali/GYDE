@@ -28,12 +28,12 @@ A minimal script to test making a phone call using Twilio.
 
 4. **Run the test script:**
    ```bash
-   python test_call.py
+   python call_alert.py
    ```
 
 ## Notes
 
-- The script calls the number **416 555 0100**
-- It uses Twilio's demo TwiML URL for the call content
+- The script calls the number in `TEST_NUMBER`
+- It reads out a sample fall alert
 - Make sure your Twilio account has calling enabled (trial accounts have limitations)
 
